@@ -1,0 +1,32 @@
+{
+  "source_directory": "C:\\Users\\28014\\FIMCFG\\worktrees\\reliability-graph-transfer-100leaves",
+  "source_branch": "codex/reliability-graph-transfer-100leaves",
+  "source_commit": "8bbc3b9",
+  "snapshot_includes_uncommitted_changes": true,
+  "defaults": "client_attention_reliable_transfer_weighted_kl",
+  "files": {
+    ".gitignore": "36fb1c99d04a6091a6c12574020aad955186fa4cd41916a90e1a52b325ab6aa9",
+    "config.py": "17f5cf880b149ed98d116d8d139d4461af28b81bce67df8835cc20ff9c361a3c",
+    "data/100leaves.mat": "90ba0a141ed07302109deebd7df935108e3413687c4bf71931001dc87acb1196",
+    "data/Handwritten.mat": "6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44",
+    "data/Scene15.mat": "52a71c6c675d5b0c1e07189778716bc52b972b17b58d8156c01422bcce2e4442",
+    "experiments/run_reliability_graph_transfer.py": "a294a321c251e8476fef4307314f5abbf345129e87d0b26146b34504d7a41b0e",
+    "models/baseModels.py": "bd771396af1f4852c14c3151ae63c1c990efe3443a67415d6abda9e28b27eaa7",
+    "models/FIMCFG.py": "29b19edaf492ea2cdc004002b57f82c13d810062dc6bec14c48f75fa8a32f334",
+    "models/FIMCFGClient.py": "500a1bc802dd8e96445d4e5dbd36349ece6e7001a2bfb9457d7beb923e157e58",
+    "models/FIMCFGServer.py": "0a667ca15a70dea374e3614e590693c02b238e20e981c176890f42d512975402",
+    "README.md": "b0eed7b8280aaec6fad1f0e19819bd2fb8580c34b790729392aa79c129c2f3b2",
+    "reference_results/100leaves_reliable_attn_silhouette_weightedkl_missing0p7_seed3_p200_e200_c3.json": "33a14626edc629f0bba708b40007d0cc0f41a4008970e2bc0f53511a73551f8f",
+    "reference_results/100leaves_reliable_attn_silhouette_weightedkl_missing0p7_seed3_p200_e200_c3.md": "3c8c20a9254b3f86021ed99e5a8b4a19ea54b9a5b0129b3f5ade1f5c49088fe0",
+    "reference_results/100leaves_reliable_rbf_silhouette_weightedkl_missing0p7_seed3_p200_e200_c3.json": "93e71a67e6f64ff13316f8daf738daaa2c691ad669ab9f45225e5d60c79a6732",
+    "reference_results/100leaves_reliable_rbf_silhouette_weightedkl_missing0p7_seed3_p200_e200_c3.md": "e4f00ba285dc5c564948b9481de0b510fc600e8d4bcb856a617328f6658654a5",
+    "requirements.txt": "72a2890e382a203b573b786f5d638cd1c96711e2c739573b068be2d32962e315",
+    "run.py": "3d34812bfe25d4733d54720da7a05f3f5d3e1f0923178afff6a13f113f723fbf",
+    "utils/datasets.py": "14377b8ede9ba23a06b3dd90fc378874c6f2c3942d04608b7862673d1686c205",
+    "utils/evaluation.py": "74f551c96a938eb800e57568f06a98860a0252e896830b034d51d5c4a19252f8",
+    "utils/graph_adjacency.py": "be620adc6aba101591100dff36d2220e0ada9ee676c18db1d1e983a9797a354b",
+    "utils/loss.py": "263ac1cedeee0a22dc66aa55fd2cc3ddd423801ca6ca3a7405a1ae37dfa78f09",
+    "utils/std_utils.py": "e80ef3f694200fa430728632a4d34cf13f898766cb3f668473fea27da58fda9a",
+    "utils/util.py": "316fb738bae7e1d7f58a6b69808d3ac44bc7f81d612d117425623dca51977f98"
+  }
+}
